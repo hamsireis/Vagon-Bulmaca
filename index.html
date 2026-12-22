@@ -1,6 +1,9 @@
 <!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>Vagon Bulmacası</title>
 <meta name="claude:search" content="Puzzle Express tarzı bir bulmaca oyunu. Taşıma bandından gelen polyomino parçalarını tek bir tren vagonunun ızgarasına yerleştirirsiniz; her satır dolunca o satırdaki görsel parçası ortaya çıkar. Kendi fotoğrafınızı yükleyebilirsiniz. Tetris ve resim bulmacalarına benzer.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1b2a3a">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
 <style>
 html,body{margin:0;height:100%;background:#1b2a3a;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;font-family:system-ui,sans-serif}
 body{display:flex;flex-direction:column;box-sizing:border-box;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
@@ -16,7 +19,7 @@ button:active{transform:scale(.96)}
 <canvas id="c"></canvas>
 <div id="bar"><button id="bR">Döndür</button><button id="bU">Geri Al</button><button id="bS">Ses: Açık</button><button id="bI">Yeni Görsel Yükle</button><button id="bX">Yeniden Başlat</button><button id="bM">Menü</button></div>
 <input id="f" type="file" accept="image/png,image/jpeg" hidden>
-<div class="ov" id="menu"><h1>🚂 Vagon Bulmacası <small style="font-size:13px;opacity:.6">sürüm 4</small></h1><button id="mR">Rota / Bölümler</button><button id="mC">Devam Et</button><button id="mP">Kendi Fotoğrafınla Oyna</button><button id="mS">Ses / Ayarlar</button></div>
+<div class="ov" id="menu"><h1>🚂 Vagon Bulmacası <small style="font-size:13px;opacity:.6">sürüm 5</small></h1><button id="mR">Rota / Bölümler</button><button id="mC">Devam Et</button><button id="mP">Kendi Fotoğrafınla Oyna</button><button id="mS">Ses / Ayarlar</button></div>
 <div class="ov" id="route" style="display:none"><div class="rh"><button id="rB">← Menü</button><input id="rQ" placeholder="İl ara…"><button id="rA">Aktif İle Git</button></div><div id="rG"></div></div>
 <div class="ov" id="set" style="display:none"><h1>Ses / Ayarlar</h1><button id="sS">Ses: Açık</button><button id="sU">Tüm Bölümleri Aç: Kapalı</button><button id="sB">← Menü</button></div>
 <script>
